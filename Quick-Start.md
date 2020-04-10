@@ -1,5 +1,3 @@
-# Quick Start
-
 This quick start will lead you to setup an early version of the Cadmus prototype on your own system. Please notice that currently this is just an early UI preview under active development, so that this procedure is used for testing purposes only.
 
 The fastest way to get playing with Cadmus is using Docker, even if this is not a requirement, and you could also manually setup your services.
