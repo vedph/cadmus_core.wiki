@@ -1,4 +1,8 @@
+# General Parts
+
 Here you find a short description of each general-purpose part.
+
+As for any part editor, the general part editors share a common UI at their top and bottom regions. On the top, you can find some information about the parent item; on the bottom, you find a `close` and a `save` button. The former closes the editor without saving (you will be prompted for confirmation if you have edited data); the latter saves the data and goes back to the items list. The `save` button is disabled when data are not valid, or are unchanged.
 
 ## Categories
 
@@ -86,7 +90,12 @@ At the top of the editor you can switch between single-point and two-points (int
 
 To visually edit a point, just fill the controls as required. Whenever you change any of these controls, the textual representation of the point gets automatically updated.
 
-To textually edit a point, type its text in the `text` box, and press Enter or click the *parse text* button; the visual editor controls will be updated accordingly.
+To textually edit a point, type its text in the `text` box, and press Enter or click the *parse text* button; the visual editor controls will be updated accordingly. You can learn about the syntax used for this text by experimenting with the visual controls and seeing the corresponding result. In short:
+
+- the value can be prefixed with `c.` = about.
+- the value uses digits or Roman numerals for centuries. When using digits and you want to represent a 2-years span, add the second year (eventually also abbreviated) after a slash (e.g. `25/4 BC`).
+- the value is followed by `BC` or `AD` for the era, and by `?` for dubious.
+- the optional hint is between braces at the end of the text.
 
 To accept the changes for each point, click the round checkmark button.
 
