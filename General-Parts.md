@@ -42,3 +42,19 @@ When editing a part, the categories are shown in a tree representing their hiera
 The list of the categories currently added to the part is shown at the bottom. You can remove any of these categories by clicking on the delete button next to each category listed.
 
 Note that the categories part should include at least 1 category. You will not be allowed to save an empty categories part (which would be meaningless). If you want to remove all the categories, just remove the whole categories part.
+
+## Historical Date
+
+## Index Keywords
+
+## Keywords
+
+## Note
+
+## Tiled Text
+
+## Token Text
+
+## Layer Fragments
+
+### Comment
