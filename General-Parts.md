@@ -35,7 +35,7 @@ Each category is identified by a string, defined in a corresponding thesaurus. T
 
 ### Categories Editor
 
-[[/images/parts/categories.png|Categories Part Editor]]
+[[/images/parts/categories-tips.png|Categories Part Editor]]
 
 When editing a part, the categories are shown in a tree representing their hierarchy. You can freely walk the tree, expanding and collapsing its nodes. Once you find the desired category, just click on it to add it to the part.
 
@@ -78,7 +78,19 @@ As a sample, consider this datation from SEG 46,1531: `367/366 B.C.? - ca. 150 A
 
 ### Historical Date Editor
 
-TODO:
+[[/images/parts/historical-date-tips.png|Historical Date Part Editor]]
+
+The editor allows entering dates either visually through controls, and textually, by just typing the text representing a point.
+
+At the top of the editor you can switch between single-point and two-points (interval) date. According to this selection, you are presented with one or two tabs for points A and B.
+
+To visually edit a point, just fill the controls as required. Whenever you change any of these controls, the textual representation of the point gets automatically updated.
+
+To textually edit a point, type its text in the `text` box, and press Enter or click the *parse text* button; the visual editor controls will be updated accordingly.
+
+To accept the changes for each point, click the round checkmark button.
+
+Finally, you can use the red X button to reset all the point data at once.
 
 ## Index Keywords
 
