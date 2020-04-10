@@ -3,15 +3,13 @@ Here you find a short description of each general-purpose part.
 ## Categories
 
 - ID: `net.fusisoft.categories`
-- thesauri: `categories@en` (required)
+- thesauri: `categories` (required)
 
 ### Categories Model
 
 The categories part is a collection of 1 or more categories assigned to the parent item. For instance, you might have an epigraphic corpus with categories like funerary, honorary, decree, law, etc.
 
-Each category is identified by a string, defined in a corresponding **thesaurus** (named `categories@en`).
-
-The thesaurus can be structured to represent a **hierarchy**, by using dots as level separators in the IDs. For instance, this thesaurus fragment has a `language` category including 3 children categories for phonology, morphology, and syntax:
+Each category is identified by a string, defined in a corresponding thesaurus. The thesaurus can be structured to represent a **hierarchy**, by using dots as level separators in the IDs. For instance, this thesaurus fragment has a `language` category including 3 children categories for phonology, morphology, and syntax:
 
 ```json
 "id": "categories@en",
@@ -46,7 +44,7 @@ Note that the categories part should include at least 1 category. You will not b
 ## Historical Date
 
 - ID: `net.fusisoft.historical-date`
-- thesauri: none.
+- thesauri: none
 
 ### Historical Date Model
 
@@ -93,7 +91,7 @@ The part is a collection of index keywords. The keyword is the index entry, and 
 
 Each keyword has:
 
-- `language`: language (usually an ISO 639 3-letters code).
+- `language`: language (usually an [ISO 639 3-letters code](https://en.wikipedia.org/wiki/ISO_639-3)).
 - `value`: keyword value.
 - `note`: a generic text note.
 - `tag`: an optional tag for this keyword, representing any additional general purpose classification.
@@ -102,9 +100,37 @@ Each keyword has:
 ### Index Keywords Editor
 
 TODO:
+
 ## Keywords
 
+- ID: `net.fusisoft.keywords`
+- thesaurus: languages (required).
+
+### Keywords Model
+
+The part is a collection of index keywords. Each keyword has:
+
+- `language`: language (usually an [ISO 639 3-letters code](https://en.wikipedia.org/wiki/ISO_639-3)).
+- `value`: keyword value.
+
+### Keywords Editor
+
+TODO:
+
 ## Note
+
+- ID: `net.fusisoft.note`
+- thesauri: `note-tags` (optional, when using a closing set of tags)
+
+### Note Model
+
+Generic text note. A note just contains a `text` plus an optional `tag` to categorize notes where required.
+
+The backend makes no assumption about the text format; the frontend uses a Markdown text to include formatting.
+
+### Node Editor
+
+TODO:
 
 ## Tiled Text
 
