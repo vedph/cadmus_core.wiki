@@ -130,7 +130,11 @@ The backend makes no assumption about the text format; the frontend uses a Markd
 
 ### Node Editor
 
-TODO:
+The editor just shows a text box to type text, and an optional tag. If using a tags thesaurus, this will be a dropdown list with a closed set to pick from. Otherwise, it will be a text box.
+
+The text is Markdown, and a preview is shown in real time as the text gets typed. At the right side of the text box a text minimap is shown.
+
+You are required to enter some text for the note. Otherwise, just delete the whole note part.
 
 ## Tiled Text
 
