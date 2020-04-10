@@ -35,6 +35,8 @@ Each category is identified by a string, defined in a corresponding thesaurus. T
 
 ### Categories Editor
 
+[[/images/parts/categories.png|Categories Part Editor]]
+
 When editing a part, the categories are shown in a tree representing their hierarchy. You can freely walk the tree, expanding and collapsing its nodes. Once you find the desired category, just click on it to add it to the part.
 
 The list of the categories currently added to the part is shown at the bottom. You can remove any of these categories by clicking on the delete button next to each category listed.
