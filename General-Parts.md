@@ -3,7 +3,7 @@ Here you find a short description of each general-purpose part.
 ## Categories
 
 - ID: `net.fusisoft.categories`
-- thesaurus ID: `categories@en` (required)
+- thesauri: `categories@en` (required)
 
 ### Categories Model
 
@@ -44,6 +44,9 @@ The list of the categories currently added to the part is shown at the bottom. Y
 Note that the categories part should include at least 1 category. You will not be allowed to save an empty categories part (which would be meaningless). If you want to remove all the categories, just remove the whole categories part.
 
 ## Historical Date
+
+- ID: `net.fusisoft.historical-date`
+- thesauri: none.
 
 ### Historical Date Model
 
