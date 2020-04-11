@@ -177,7 +177,15 @@ You are required to enter some text for the note. Otherwise, just delete the who
 
 ## Tiled Text
 
-TODO:
+- ID: `net.fusisoft.tiled-text`
+- role ID: `base-text`
+- thesauri: none.
+
+The tiled-based text is a plain text with arbitrary tokenization and optional metadata linked to each of its rows and tiles. This is a special type of text, as usually a token-based text is enough.
+
+For instance, tiles can be used to represent non-alphabetic writing systems, or texts where we have the requirement of arbitrary tokenization and/or special metadata to be attached to tokens.
+
+A sample of the latter scenario is when importing TEI-based documents which should be later re-exported while preserving their original segmentation and metadata.
 
 ### Tiled Text Model
 
@@ -188,6 +196,10 @@ TODO:
 TODO:
 
 ## Token Text
+
+- ID: `net.fusisoft.token-text`
+- role ID: `base-text`
+- thesauri: none.
 
 The token-based text is just a plain text, designed to be the base for a set of metatextual data layers, and using token-based coordinates.
 
