@@ -97,7 +97,7 @@ To textually edit a point, type its text in the `text` box, and press Enter or c
 - the value is followed by `BC` or `AD` for the era, and by `?` for dubious.
 - the optional hint is between braces at the end of the text.
 
-To accept the changes for each point, click the round checkmark button.
+To accept the changes for each point A or B, click the round checkmark button.
 
 Finally, you can use the red X button to reset all the point data at once.
 
@@ -122,7 +122,17 @@ Each keyword has:
 
 ### Index Keywords Editor
 
-TODO:
+[[/images/parts/index-keywords01-tips.png|Index Keywords Part Editor - List]]
+
+The editor shows a list of keywords. Just click the edit button to edit, or the delete button to remove it.
+
+To add a new keyword, click the `+` circle button; the new keyword will be edited.
+
+Once editing, the keyword tab appears with the editable data for each keyword:
+
+[[/images/parts/index-keywords02.png|Index Keywords Part Editor - Keyword]]
+
+You can either save the changes with the round checkmark button, or discard them with the X red button next to it.
 
 ## Keywords
 
@@ -138,7 +148,11 @@ The part is a collection of index keywords. Each keyword has:
 
 ### Keywords Editor
 
-TODO:
+[[/images/parts/keywords-tips.png|Keywords Part Editor]]
+
+The editor shows a list of existing keywords at its bottom. Each of them has a delete button for removing it.
+
+To add a new keyword, in the top area of the editor select a language and type the keyword, then click the `add` button.
 
 ## Note
 
