@@ -4,6 +4,16 @@ Here you find a short description of each general-purpose part.
 
 As for any part editor, the general part editors share a common UI at their top and bottom regions. On the top, you can find some information about the parent item; on the bottom, you find a `close` and a `save` button. The former closes the editor without saving (you will be prompted for confirmation if you have edited data); the latter saves the data and goes back to the items list. The `save` button is disabled when data are not valid, or are unchanged.
 
+- [categories part](#categories)
+- [historical date part](#historical-date)
+- [index keywords part](#index-keywords)
+- [keywords part](#keywords)
+- [note part](#note)
+- [tiled text part](#tiled-text)
+- [token text part](#token-text)
+- [token text layer part](#token-text-layer)
+- [comment fragment](#comment)
+
 ## Categories
 
 - ID: `net.fusisoft.categories`
@@ -216,6 +226,33 @@ The model for this part just contains the text, and an optional citation, whose 
 The editor just contains a text box where the text is freely edited. At the right side of this box, a minimap of the text is shown.
 
 The optional citation can be entered in the small text box at the top.
+
+## Token Text Layer
+
+- ID: `net.fusisoft.token-text-layer`
+- role ID: the fragment ID (always starting with `fr.`)
+
+Any token-based text layer part uses the same editor to manage fragments and their link to the base text; then, a specialized editor is used when editing or adding fragments.
+
+### Token Text Layer Editor
+
+[[/images/parts/token-text-layer-tips.png|Token Text Layer Part Editor]]
+
+The editor shows the base text, where each portion connected to a fragment is highlighted. From here, you can add, edit or remove any fragment:
+
+- to *add* a fragment, select the text portion to be connected with it and click the `+` button. Note that no part of the text to be connected to a new fragment should already be included into another one, as fragments are not allowed to overlap.
+- to *edit* a fragment, select any portion of the highlighted text (the selection does not need to be precise, as far as it includes at least one highlighted character), and click the pen button.
+- to *delete* a fragment, select it as if you were going to edit it, and click the red trash button (you will be prompted for confirmation).
+- to get the *coordinates* of the current selection, click the `i` button. This is also used in layer hints, when you want to set the target of a movement operation (see below).
+
+At the bottom of any layer editor there always is a **layer hints** section. This is an experimental tool to aid users in [layers reconciliation](https://github.com/vedph/cadmus_core/blob/master/Doc/layer-reconciliation.md). This reconciliation should happen any time after the base text has changed and layers were already linked to it. The tool provides a list of hints, one for each fragment in the layer; this way, even when a fragment might be found linked to a no-more existing portion of text it can be displayed here.
+
+For each fragment, the tool lists:
+
+- its location. This is unique inside the layer.
+- an optional description hinting at the reconciliation strategy for that fragment, when it has been potentially or surely affected by a text change.
+- when an automatic patch is possible, the description of its operation and a checkbox. You can check this to enlist the patch among those to be applied. When you are ready, you can apply all the patches at once, by clicking the `apply patches` button at the bottom of the list.
+- buttons for editing the fragment, deleting it, or moving it to the target location selected in the part layer editor. This can be useful when layer fragments have fallen off the base text because of dramatic changes in it.
 
 ## Layer Fragments
 
