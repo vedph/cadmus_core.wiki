@@ -163,9 +163,11 @@ To add a new keyword, in the top area of the editor select a language and type t
 
 Generic text note. A note just contains a `text` plus an optional `tag` to categorize notes where required.
 
-The backend makes no assumption about the text format; the frontend uses a Markdown text to include formatting.
+The backend makes no assumption about the text format; the frontend uses a Markdown text to add formatting.
 
 ### Node Editor
+
+[[/images/parts/note-tips.png|Note Part Editor]]
 
 The editor just shows a text box to type text, and an optional tag. If using a tags thesaurus, this will be a dropdown list with a closed set to pick from. Otherwise, it will be a text box.
 
@@ -175,8 +177,36 @@ You are required to enter some text for the note. Otherwise, just delete the who
 
 ## Tiled Text
 
+TODO:
+
+### Tiled Text Model
+
+TODO:
+
+### Tiled Text Editor
+
+TODO:
+
 ## Token Text
+
+The token-based text is just a plain text, designed to be the base for a set of metatextual data layers, and using token-based coordinates.
+
+### Token Text Model
+
+A *token* here is any sequence of characters separated by space. Thus, users just type the text freely, and the system targets each text portion using two coordinates, one for line (Y), and another for token (X). For instance, in the picture below the token `Venus` has Y=2 and X=2.
+
+The model for this part just contains the text, and an optional citation, whose meaning varies according to the document being handled; for instance, in a literary text it might be the start and end citations defining the text span; in an epigraphical corpus it might be a conventional citation for the inscription; etc.
+
+### Token Text Editor
+
+[[/images/parts/token-text-tips.png|Token Text Part Editor]]
+
+The editor just contains a text box where the text is freely edited. At the right side of this box, a minimap of the text is shown.
+
+The optional citation can be entered in the small text box at the top.
 
 ## Layer Fragments
 
 ### Comment
+
+TODO: comment
