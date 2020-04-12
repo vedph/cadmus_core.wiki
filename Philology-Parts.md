@@ -45,7 +45,7 @@ If required, notes can be Markdown to include some minimal formatting. This shou
 
 #### Apparatus Editor
 
-[[/images/parts/fr-apparatus01-tips.png|Apparatus Fragment Editor]]
+[[/images/parts/fr-apparatus01.png|Apparatus Fragment Editor]]
 
 The apparatus fragment editor shows the list of all the entries in the fragment.
 
