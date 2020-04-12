@@ -27,6 +27,8 @@ As for any part editor, the general part editors share a common UI at their top 
 
 #### Apparatus Model
 
+The apparatus fragment can include 1 or more entries. These mostly represent variants, but can also be mere annotations.
+
 Each apparatus fragment has these properties:
 
 - `tag`: an optional arbitrary string representing a categorization of some sort for that fragment, e.g. "margin", "interlinear", etc. This can be overridden by variants `tag`.
@@ -109,6 +111,37 @@ The operators are:
 - *swap*: `"A"@NxN~"B"@NxN` where both `"A"` and `"B"` are optional, e.g. `"r"@2x1~"s"@4x1`, with an A-range (whose length is always greater than 0) and a B-range (whose length is always greater than 0). The A and B values are optional but recommended.
 
 Further, all the operations may optionally have a classification tag (in `[]`), which is useful also for indexing purposes, and a short note (in `{}`).
+
+Tto account for the underlying linguistic phenomenon, often user intervention is required. In the case of `BIXIT` for `VIXIT`, we just have a replacement accounting for the hypercorrection due to the spirantization of `B`. Thus:
+
+```txt
+BIXIT -> VIXIT
+12345
+
+"b"@1x1="v"
+```
+
+This operation can automatically be provided by diffing.
+
+Yet, consider another case, like `PENA` for `POENA`. Here, we want to best represent the monophthongization; so we do not describe the operation in term of an insert (which is what would come out from diffing these two forms); but rather in terms of a replace. This better encodes the linguistic phenomenon by which `OE` gets written as `E`:
+
+```txt
+PENA -> POENA
+1234
+
+"e"@2x1="oe"
+```
+
+Again, consider `ACCERSO` for `ARCESSO`. Here, 3 operations are joined together. The starting point is the mobility of liquids, by which `R` is moved earlier in the word. This triggers the degemination of `C`, and the complementary gemination of `S`, which preserves the prosodical profile of the word after the initial consonantic change. All this evolution is summarized by these 3 operations, which in turn underly the non-standard orthography registered in the layer:
+
+```txt
+ACCERSO -> ARCESSO
+1234567
+
+"r"@5x1>@2x0
+"cc"@2x2="c"
+"s"@6x1="ss"
+```
 
 #### Orthography Editor
 

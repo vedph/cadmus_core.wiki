@@ -1,18 +1,37 @@
 # General Parts
 
+- [General Parts](#general-parts)
+  - [Categories](#categories)
+    - [Categories Model](#categories-model)
+    - [Categories Editor](#categories-editor)
+  - [Historical Date](#historical-date)
+    - [Historical Date Model](#historical-date-model)
+    - [Historical Date Editor](#historical-date-editor)
+  - [Index Keywords](#index-keywords)
+    - [Index Keywords Model](#index-keywords-model)
+    - [Index Keywords Editor](#index-keywords-editor)
+  - [Keywords](#keywords)
+    - [Keywords Model](#keywords-model)
+    - [Keywords Editor](#keywords-editor)
+  - [Note](#note)
+    - [Note Model](#note-model)
+    - [Node Editor](#node-editor)
+  - [Tiled Text](#tiled-text)
+    - [Tiled Text Model](#tiled-text-model)
+    - [Tiled Text Editor](#tiled-text-editor)
+  - [Token Text](#token-text)
+    - [Token Text Model](#token-text-model)
+    - [Token Text Editor](#token-text-editor)
+  - [Token Text Layer](#token-text-layer)
+    - [Token Text Layer Editor](#token-text-layer-editor)
+  - [Layer Fragments](#layer-fragments)
+    - [Comment](#comment)
+      - [Comment Model](#comment-model)
+      - [Comment Editor](#comment-editor)
+
 Here you find a short description of the most relevant  general-purpose part.
 
 As for any part editor, the general part editors share a common UI at their top and bottom regions. On the top, you can find some information about the parent item; on the bottom, you find a `close` and a `save` button. The former closes the editor without saving (you will be prompted for confirmation if you have edited data); the latter saves the data and goes back to the items list. The `save` button is disabled when data are not valid, or are unchanged.
-
-- [categories part](#categories)
-- [historical date part](#historical-date)
-- [index keywords part](#index-keywords)
-- [keywords part](#keywords)
-- [note part](#note)
-- [tiled text part](#tiled-text)
-- [token text part](#token-text)
-- [token text layer part](#token-text-layer)
-- [comment fragment](#comment)
 
 ## Categories
 
