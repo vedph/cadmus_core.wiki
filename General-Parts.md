@@ -1,6 +1,6 @@
 # General Parts
 
-Here you find a short description of each general-purpose part.
+Here you find a short description of the most relevant  general-purpose part.
 
 As for any part editor, the general part editors share a common UI at their top and bottom regions. On the top, you can find some information about the parent item; on the bottom, you find a `close` and a `save` button. The former closes the editor without saving (you will be prompted for confirmation if you have edited data); the latter saves the data and goes back to the items list. The `save` button is disabled when data are not valid, or are unchanged.
 
