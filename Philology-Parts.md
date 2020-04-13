@@ -6,6 +6,8 @@
       - [Apparatus Model](#apparatus-model)
       - [Apparatus Editor](#apparatus-editor)
     - [Chronology](#chronology)
+      - [Chronology Model](#chronology-model)
+      - [Chronology Editor](#chronology-editor)
     - [Ligature](#ligature)
     - [Metrics](#metrics)
     - [Orthography](#orthography)
@@ -69,13 +71,32 @@ Once done, you can either save the entry with the round checkmark button, or dis
 
 ### Chronology
 
+- ID: `fr.net.fusisoft.chronology`
+- thesauri: `chronology-tags` (to use a closed set of tags)
+
+The chronology layer fragment contains a chronological indication linked to a specific portion of text where this indication is explicit or can be inferred.
+
+#### Chronology Model
+
+The fragment contains a date, modeled as the date in the [historical date part](General-Parts.md#historical-date), a label (e.g. "battle of Marathon"), and an optional tag, representing some sort of classification for the chronological indication (e.g. "battle", "treatise", "priesthood", etc.).
+
+#### Chronology Editor
+
 TODO:
 
 ### Ligature
 
+- ID: `fr.net.fusisoft.ligature`
+
+Epigraphical letters ligatures, according to the classification by Manzella 1987 149-151: ligature (abbreviation: `L`), inversion ("inversione", `I`), overlap ("sovrapposizione", `O`), replacement ("sostituzione", `R`), graft ("innesto", `G`), inclusion ("inclusione", `N`), connection ("nesso", `C`), complex (`X`).
+
 TODO:
 
 ### Metrics
+
+- ID: `fr.net.fusisoft.metrics`
+
+Metrics layer fragment, used to mark the text as part of a metrical verse.
 
 TODO:
 
@@ -159,8 +180,16 @@ If you prefer to visually edit an operation, rather than using this syntax, you 
 
 ### Quotation
 
+- ID: `fr.net.fusisoft.quotation`
+
+Quotation layer fragment, used to mark literary quotations in the text.
+
 TODO:
 
 ### Witnesses
+
+- ID: `fr.net.fusisoft.witnesses`
+
+Witnesses layer fragment. This collects 1 or more witnesses which represent the source for the base text. Each witness has an ID which uniquely identifies the source (e.g. Fest. for Festus grammaticus), a citation (e.g. p.236), a Markdown text, and an optional short note.
 
 TODO:

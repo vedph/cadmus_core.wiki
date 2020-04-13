@@ -4,6 +4,7 @@
   - [Categories](#categories)
     - [Categories Model](#categories-model)
     - [Categories Editor](#categories-editor)
+  - [Hierarchy](#hierarchy)
   - [Historical Date](#historical-date)
     - [Historical Date Model](#historical-date-model)
     - [Historical Date Editor](#historical-date-editor)
@@ -75,6 +76,13 @@ When editing a part, the categories are shown in a tree representing their hiera
 The list of the categories currently added to the part is shown at the bottom. You can remove any of these categories by clicking on the delete button next to each category listed.
 
 Note that the categories part should include at least 1 category. You will not be allowed to save an empty categories part (which would be meaningless). If you want to remove all the categories, just remove the whole categories part.
+
+## Hierarchy
+
+- ID: `net.fusisoft.hierarchy`
+- thesauri:
+
+This part defines a hierarchy among some items, by connecting a parent item to any number of children items. The part targets the parent item, and can also specify its coordinates in the hierarchy tree, by setting its `Y` (depth level) and `X` (sibling position) values. Finally, a `Tag` can be used to apply several different hierarchies to the same items.
 
 ## Historical Date
 
