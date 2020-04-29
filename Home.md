@@ -6,5 +6,6 @@ Welcome to the Cadmus wiki! This is work in progress.
 
 - [quick start](Quick-Start)
 - browsing items
+- [searching items](Searching-Items)
 - [general parts](General-Parts)
 - [philology parts](Philology-Parts)
