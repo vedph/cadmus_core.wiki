@@ -38,6 +38,8 @@ As for any part editor, the general part editors share a common UI at their top 
 
 - ID: `net.fusisoft.categories`
 - thesauri: `categories` (required)
+- pins:
+  - for each category: name=`category`, value=category ID, sorted by value.
 
 ### Categories Model
 
@@ -81,6 +83,10 @@ Note that the categories part should include at least 1 category. You will not b
 
 - ID: `net.fusisoft.hierarchy`
 - thesauri:
+- pins:
+  - `y`=Y value.
+  - `x`=X value.
+  - `tag`=tag (optional).
 
 This part defines a hierarchy among some items, by connecting a parent item to any number of children items. The part targets the parent item, and can also specify its coordinates in the hierarchy tree, by setting its `Y` (depth level) and `X` (sibling position) values. Finally, a `Tag` can be used to apply several different hierarchies to the same items.
 
@@ -88,6 +94,8 @@ This part defines a hierarchy among some items, by connecting a parent item to a
 
 - ID: `net.fusisoft.historical-date`
 - thesauri: none
+- pins:
+  - `date-sort-value`: date sort value.
 
 ### Historical Date Model
 
@@ -142,6 +150,8 @@ Finally, you can use the red X button to reset all the point data at once.
 
 - ID: `net.fusisoft.index-keywords`
 - thesauri: `languages` (optional), `keyword-indexes` (optional)
+- pins:
+  - for each keyword: name=`keyword.<indexId>.<language>` (`indexId` may be empty), value=keyword value; sorted by index ID, language, and value.
 
 ### Index Keywords Model
 
@@ -175,6 +185,8 @@ You can either save the changes with the round checkmark button, or discard them
 
 - ID: `net.fusisoft.keywords`
 - thesaurus: languages (required).
+- pins:
+  - for each keyword: name=`keyword.<language>`, value=keyword value; sorted by language and value.
 
 ### Keywords Model
 
@@ -195,6 +207,9 @@ To add a new keyword, in the top area of the editor select a language and type t
 
 - ID: `net.fusisoft.note`
 - thesauri: `note-tags` (optional, when using a closing set of tags)
+- has text: yes
+- pins:
+  - `tag`=tag (optional).
 
 ### Note Model
 
@@ -217,6 +232,9 @@ You are required to enter some text for the note. Otherwise, just delete the who
 - ID: `net.fusisoft.tiled-text`
 - role ID: `base-text`
 - thesauri: none.
+- has text: yes.
+- pins:
+  - `citation`=citation (optional).
 
 The tiled-based text is a plain text with arbitrary tokenization and optional metadata linked to each of its rows and tiles. This is a special type of text, as usually a token-based text is enough.
 
@@ -260,6 +278,9 @@ Once you are done, click the `save data` button to save the metadata, or the red
 - ID: `net.fusisoft.token-text`
 - role ID: `base-text`
 - thesauri: none.
+- has text: yes.
+- pins:
+  - `citation`=citation (optional).
 
 The token-based text is just a plain text, designed to be the base for a set of metatextual data layers, and using token-based coordinates.
 
@@ -310,6 +331,8 @@ For each fragment, the tool lists:
 
 - ID: `fr.net.fusisoft.comment`
 - thesauri: `comment-tags` (optional, when using a closed tags set)
+- pins:
+  - `tag`=tag (optional).
 
 #### Comment Model
 
