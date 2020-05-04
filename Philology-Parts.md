@@ -10,6 +10,7 @@
       - [Chronology Editor](#chronology-editor)
     - [Ligature](#ligature)
     - [Metrics](#metrics)
+      - [Metrics Model](#metrics-model)
     - [Orthography](#orthography)
       - [Orthography Model](#orthography-model)
       - [Orthography Editor](#orthography-editor)
@@ -26,6 +27,10 @@ As for any part editor, the general part editors share a common UI at their top 
 
 - ID: `fr.net.fusisoft.apparatus`
 - thesauri: `apparatus-tags`, `apparatus-witnesses`, `apparatus-authors` (all optional)
+- pins: for every distinct variant, witness, or author:
+  - `fr.variant`=variant (in its normalized form if stored, else just the variant).
+  - `fr.witness`=witness.
+  - `fr.author`=author.
 
 #### Apparatus Model
 
@@ -73,6 +78,9 @@ Once done, you can either save the entry with the round checkmark button, or dis
 
 - ID: `fr.net.fusisoft.chronology`
 - thesauri: `chronology-tags` (to use a closed set of tags)
+- pins:
+  - `fr.date-value`: date sort value.
+  - `fr.tag`: tag (optional).
 
 The chronology layer fragment contains a chronological indication linked to a specific portion of text where this indication is explicit or can be inferred.
 
@@ -87,6 +95,8 @@ TODO:
 ### Ligature
 
 - ID: `fr.net.fusisoft.ligature`
+- pins:
+  - `fr.ligature`=ligature type letter.
 
 Epigraphical letters ligatures, according to the classification by Manzella 1987 149-151: ligature (abbreviation: `L`), inversion ("inversione", `I`), overlap ("sovrapposizione", `O`), replacement ("sostituzione", `R`), graft ("innesto", `G`), inclusion ("inclusione", `N`), connection ("nesso", `C`), complex (`X`).
 
@@ -95,12 +105,22 @@ TODO:
 ### Metrics
 
 - ID: `fr.net.fusisoft.metrics`
+- pins:
+  - `fr.metre`=metre, suffixed with * when imperfect.
 
 Metrics layer fragment, used to mark the text as part of a metrical verse.
 
-TODO:
+#### Metrics Model
+
+- `metre`: the metre ID.
+- `number`: the number for the portion of the base text this fragment refers to. This might be a simple verse number like `1`, or a more structured numbering like `11.3` (e.g. for strophe 11, line 3). Should the base text include several metrical compositions (e.g. a prose text including 2 epigrams), the first number might represent the composition number, and the others the structure of each composition. At any rate, you should adopt a convention which allows sorting the fragments by their number value, treated as a raw string.
+- `isImperfect`: a boolean value indicating whether this verse is imperfectly or incompletely implemented.
+- `note`: an optional note.
 
 ### Orthography
+
+- ID: `fr.net.fusisoft.orthography`
+- pins: if operations have tags, the operations with tags are grouped by them, and a pin is returned for each group, with its name equal to `fr.msp` + the grouped operations tag, and its value equal to the count of such operations. These pins are sorted by their name.
 
 #### Orthography Model
 
