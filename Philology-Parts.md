@@ -120,7 +120,7 @@ Metrics layer fragment, used to mark the text as part of a metrical verse.
 ### Orthography
 
 - ID: `fr.net.fusisoft.orthography`
-- pins: if operations have tags, the operations with tags are grouped by them, and a pin is returned for each group, with its name equal to `fr.msp` + the grouped operations tag, and its value equal to the count of such operations. These pins are sorted by their name.
+- pins: if operations have tags, the operations with tags are grouped by them, and a pin is returned for each group, with its name equal to `fr.msp` + the grouped operations tag, and its value equal to the count of such operations. These pins are sorted by their name. Also, if item is received and it has a base text part and an orthography layer part, two additional pins are returned: `fr.orthography-txt` with the original orthography got from the base text, and `fr.orthography-std` with the Standard orthography from this fragment.
 
 #### Orthography Model
 
