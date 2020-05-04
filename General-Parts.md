@@ -95,7 +95,7 @@ This part defines a hierarchy among some items, by connecting a parent item to a
 - ID: `net.fusisoft.historical-date`
 - thesauri: none
 - pins:
-  - `date-sort-value`: date sort value.
+  - `date-value`: date sort value.
 
 ### Historical Date Model
 
@@ -332,7 +332,7 @@ For each fragment, the tool lists:
 - ID: `fr.net.fusisoft.comment`
 - thesauri: `comment-tags` (optional, when using a closed tags set)
 - pins:
-  - `tag`=tag (optional).
+  - `fr.tag`=tag (optional).
 
 #### Comment Model
 
