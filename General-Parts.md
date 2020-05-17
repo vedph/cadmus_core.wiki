@@ -1,6 +1,9 @@
 # General Parts
 
 - [General Parts](#general-parts)
+  - [Bibliography](#bibliography)
+    - [Bibliography Model](#bibliography-model)
+    - [Bibliography Editor](#bibliography-editor)
   - [Categories](#categories)
     - [Categories Model](#categories-model)
     - [Categories Editor](#categories-editor)
@@ -34,12 +37,70 @@ Here you find a short description of the most relevant  general-purpose part.
 
 As for any part editor, the general part editors share a common UI at their top and bottom regions. On the top, you can find some information about the parent item; on the bottom, you find a `close` and a `save` button. The former closes the editor without saving (you will be prompted for confirmation if you have edited data); the latter saves the data and goes back to the items list. The `save` button is disabled when data are not valid, or are unchanged.
 
+## Bibliography
+
+- ID: `net.fusisoft.bibliography`
+- thesauri: `languages` (required), `bibliography-types`, `bibliography-author-roles`.
+- pins:
+  - for each entry (omitting duplicates): 1 `biblio.type`=entry type ID, 1-N `biblio.author`=author last name (filtered), 1 `biblio.title`=title (filtered), 0-1 `biblio.container`=container name (filtered), 0-N `biblio.keyword`=keyword. Filtering implies preserving only letters, digits, whitespaces (normalized), and apostrophe. Letters are all lowercase and without any diacritics.
+
+### Bibliography Model
+
+The bibliography part contains any number of bibliographic entries, which may equally represent books, articles, ebooks, web pages, tweets, etc. Each entry has the following properties:
+
+- `typeId`: the type identifier for the entry and its container: e.g. book, journal article, book article, proceedings article, journal review, ebook, site, magazine, newspaper, tweet, TV series, etc. Usually the ID is drawn from a thesaurus.
+- `authors`: 1 or more authors, each having a first name, a last name, and an optional role ID. The role IDs are usually drawn from a thesaurus, and mostly used for contributors.
+- `title`
+- `language`: the ISO 639-3 letters (primary) language code of the bibliographic entry, drawn from a thesaurus.
+- `container`: the optional container: a journal, a book, a collection of proceedings, etc.
+- `contributors`: 0 or more contributors, with the same properties of the authors. Usually they also have some role specified, e.g. "editor" for the editor of a book collecting a number of articles from different authors, "translator", "organization", etc.
+- `edition`: the optional edition number. Default is 0.
+- `number`: the optional alphanumeric number (e.g. for a journal).
+- `publisher`: the optional publisher name.
+- `yearPub`: the optional year of publication. Default is 0.
+- `placePub`: the optional place of publication.
+- `location`: the location identifier for the bibliographic item, e.g. an URL or a DOI.
+- `accessDate`: the optional last access date, typically used for web resources.
+- `firstPage`, `lastPage`: the optional pages range. Default values are 0.
+- `keywords`: any number of optional keywords assigned to the entry, each with its language and value.
+- `note`: an optional free text note.
+
+### Bibliography Editor
+
+The bibliography editor shows a list of bibliographical entries.
+
+[[/images/parts/bibliography01-tips.png|Bibliography Part Editor]]
+
+To edit, delete, or move any entry just click the buttons next to it. To add a new entry, click the plus button below the list.
+
+When you edit a new or existing entry, the entry editor is shown.
+
+The entry editor has 3 panes: *general*, *container*, and *keywords*. Once you have done entering the entry's data, click the round buttons at its bottom to either save or discard your changes. This will bring you back to the entries list.
+
+The *general* pane contains the bibliographic entry type and primary language, its author(s) and title, and an optional note:
+
+[[/images/parts/bibliography02-tips.png|Bibliography Part Editor - General]]
+
+You can add as many authors as you want, entering the last name and first name (and optionally the role) of each. Use the buttons next to each author to delete it, add another one below it, or move it up or down.
+
+The *container* pane is used to specify the bibliographic entry container, like a journal, a book, etc.
+
+[[/images/parts/bibliography03-tips.png|Bibliography Part Editor - Container]]
+
+Besides its name, the container has any number of contributors with various roles, which are added and edited just like the entry's authors; also, you can specify the number, place and year of publication, location (e.g. a URI or DOI), last access date, and pages range.
+
+Finally, the *keywords* pane allows you to add as many keywords as you want to the entry. Each keyword has its language and value.
+
+[[/images/parts/bibliography04-tips.png|Bibliography Part Editor - Keywords]]
+
+To add a keyword, select its language and type it, then click the plus button. You can then delete or move keywords in the list as desired.
+
 ## Categories
 
 - ID: `net.fusisoft.categories`
 - thesauri: `categories` (required)
 - pins:
-  - for each category: name=`category`, value=category ID, sorted by value.
+  - for each category: `name`=category, `value`=category ID, sorted by value.
 
 ### Categories Model
 

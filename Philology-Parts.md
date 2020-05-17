@@ -14,7 +14,7 @@
     - [Orthography](#orthography)
       - [Orthography Model](#orthography-model)
       - [Orthography Editor](#orthography-editor)
-    - [Quotation](#quotation)
+    - [Quotations](#quotations)
     - [Witnesses](#witnesses)
 
 Here you find a short description of the most relevant philologic  parts. Most of them are derived from legacy projects, and might be refactored.
@@ -198,11 +198,11 @@ To manually add an operation, click the round `+` button and type it.
 
 If you prefer to visually edit an operation, rather than using this syntax, you can click the pen button next to each operation to expand it in the `Visual` editor; then, fill the controls as needed and click the round checkmark button to save, or the red cancel button next to it to discard changes.
 
-### Quotation
+### Quotations
 
-- ID: `fr.net.fusisoft.quotation`
+- ID: `fr.net.fusisoft.quotations`
 
-Quotation layer fragment, used to mark literary quotations in the text.
+Quotations layer fragment, used to mark literary quotations in the text.
 
 TODO:
 
