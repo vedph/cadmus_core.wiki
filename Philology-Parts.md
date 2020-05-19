@@ -19,9 +19,9 @@
       - [Quotations Editor](#quotations-editor)
     - [Witnesses](#witnesses)
 
-Here you find a short description of the most relevant philologic  parts. Most of them are derived from legacy projects, and might be refactored.
+Here you find a short description of the most relevant philologic parts. Some of them are derived from legacy projects, and might be refactored.
 
-As for any part editor, the general part editors share a common UI at their top and bottom regions. On the top, you can find some information about the parent item; on the bottom, you find a `close` and a `save` button. The former closes the editor without saving (you will be prompted for confirmation if you have edited data); the latter saves the data and goes back to the items list. The `save` button is disabled when data are not valid, or are unchanged.
+As for any part editor, the general part editors share a common UI at their top and bottom regions. On the top, you can find some information about the parent item; on the bottom, you find a `close` and a `save` button. The former button closes the editor without saving (you will be prompted for confirmation if you have edited data); the latter saves the data and goes back to the items list. The `save` button is disabled when data are not valid, or are unchanged.
 
 ## Layer Fragments
 
@@ -92,7 +92,7 @@ The fragment contains a date, modeled as the date in the [historical date part](
 
 #### Chronology Editor
 
-[[/images/parts/fr-chronology.png|Chronology Fragment Editor]]
+[[/images/parts/fr-chronology-tips.png|Chronology Fragment Editor]]
 
 The editor couples essential data about the event (a classification tag and a label) with a datation, edited as in the [historical date part](General-Parts.md#historical-date-editor).
 
@@ -245,6 +245,8 @@ The author and work are selected from closed lists when the corresponding thesau
 
 - ID: `fr.net.fusisoft.witnesses`
 
-Witnesses layer fragment. This collects 1 or more witnesses which represent the source for the base text. Each witness has an ID which uniquely identifies the source (e.g. Fest. for Festus grammaticus), a citation (e.g. p.236), a Markdown text, and an optional short note.
+Witnesses layer fragment. This collects 1 or more witnesses which represent the source for the base text. Each witness has an ID which uniquely identifies the source (e.g. `Fest.` for *Festus grammaticus*), a citation (e.g. `p.236`), a Markdown text, and an optional short note.
+
+In contrast with the literary quotations fragment, this is a lightweight legacy model which just records the quotation's source.
 
 TODO:
