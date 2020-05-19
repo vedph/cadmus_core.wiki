@@ -92,7 +92,9 @@ The fragment contains a date, modeled as the date in the [historical date part](
 
 #### Chronology Editor
 
-TODO:
+[[/images/parts/fr-chronology.png|Chronology Fragment Editor]]
+
+The editor couples essential data about the event (a classification tag and a label) with a datation, edited as in the [historical date part](General-Parts.md#historical-date-editor).
 
 ### Ligature
 
