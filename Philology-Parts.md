@@ -88,7 +88,7 @@ The chronology layer fragment contains a chronological indication linked to a sp
 
 #### Chronology Model
 
-The fragment contains a date, modeled as the date in the [historical date part](General-Parts.md#historical-date), a label (e.g. "battle of Marathon"), and an optional tag, representing some sort of classification for the chronological indication (e.g. "battle", "treatise", "priesthood", etc.).
+The fragment contains a date, modeled as the date in the [historical date part](General-Parts.md#historical-date), a label (e.g. "battle of Marathon"), and an optional tag, representing some sort of classification for the chronological indication (e.g. "battle", "treatise", "priesthood", etc.). Also, an optional event ID is provided to allow linking this date to an external reference (e.g. an events ontology).
 
 #### Chronology Editor
 
