@@ -15,6 +15,8 @@
       - [Orthography Model](#orthography-model)
       - [Orthography Editor](#orthography-editor)
     - [Quotations](#quotations)
+      - [Quotations Model](#quotations-model)
+      - [Quotations Editor](#quotations-editor)
     - [Witnesses](#witnesses)
 
 Here you find a short description of the most relevant philologic  parts. Most of them are derived from legacy projects, and might be refactored.
@@ -201,10 +203,41 @@ If you prefer to visually edit an operation, rather than using this syntax, you 
 ### Quotations
 
 - ID: `fr.net.fusisoft.quotations`
+- thesauri: `quotation-works` (optional), `quotation-tags` (optional). The quotation works thesaurus is assumed to provide both author IDs and work IDs; in the latter type, the author and work ID are separated by a dot. For instance, `verg`=`Vergilius` for the author, and `verg.ecl`=`eclogae`. The editor extracts authors and works from the thesaurus and displays them in separated controls.
+- pins: for each entry (omitting duplicates):
+  - `fr.author`: author (filtered)
+  - `fr.work`: work (filtered)
+  - `fr.citation-uri`: optional citation URI
+  - `fr.tag`: optional tag
 
 Quotations layer fragment, used to mark literary quotations in the text.
 
-TODO:
+#### Quotations Model
+
+The quotations fragment includes any number of quotation entries. Each entry has these properties:
+
+- `author` and `work` (usually IDs drawn from a thesaurus).
+- `citation`: the work's passage citation (e.g. `3.24`).
+- `citation URI`: an optional URI used to identify the quotation's citation in a reference citational system.
+- `variant`: the optional modified quotation text, when the text this layer fragment refers to is different from the quoted text.
+- `tag`: tag to group quotations in any meaningful way.
+- `note`: an optional note.
+
+#### Quotations Editor
+
+The bibliography editor shows a list of bibliographical entries.
+
+[[/images/parts/fr-quotations01-tips.png|Quotations Fragment - List]]
+
+To edit, delete, or move any entry just click the buttons next to it. To add a new entry, click the plus button below the list.
+
+When you edit a new or existing entry, the entry editor is shown.
+
+[[/images/parts/fr-quotations02-tips.png|Quotations Fragment - Entry]]
+
+The tag can either be a free text or a selectable option, when the corresponding thesaurus is defined.
+
+The author and work are selected from closed lists when the corresponding thesaurus is defined; otherwise, they are just typed freely. In the former case, the works list gets filled with the works belonging to the selected author.
 
 ### Witnesses
 
