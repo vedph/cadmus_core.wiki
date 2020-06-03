@@ -6,7 +6,7 @@ The fastest way to get playing with Cadmus is using Docker, even if this is not 
 
 1. ensure you have installed [Docker](https://docs.docker.com/engine/install/) on your system. You must install also Docker compose; this is already installed when using an installer (e.g. in Windows), while it requires to be installed via command line in Linux (see below).
 
-2. download the [Docker compose script](https://github.com/vedph/cadmus_web/blob/master/docker-compose.yml) saving it anywhere in your system.
+2. download the [Docker compose script](https://github.com/vedph/cadmus_web/blob/master/docker-compose.yml), saving it anywhere in your system.
 
 3. open a terminal window, and enter the directory where you downloaded the script. Then type this command (be sure to prefix it with `sudo` for Linux-based platforms):
 
