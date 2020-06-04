@@ -28,6 +28,7 @@
     - [Token Text Editor](#token-text-editor)
   - [Token Text Layer](#token-text-layer)
     - [Token Text Layer Editor](#token-text-layer-editor)
+  - [Tiled Text Layer](#tiled-text-layer)
   - [Layer Fragments](#layer-fragments)
     - [Comment](#comment)
       - [Comment Model](#comment-model)
