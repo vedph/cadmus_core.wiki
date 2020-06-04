@@ -386,6 +386,15 @@ For each fragment, the tool lists:
 - when an automatic patch is possible, the description of its operation and a checkbox. You can check this to enlist the patch among those to be applied. When you are ready, you can apply all the patches at once, by clicking the `apply patches` button at the bottom of the list.
 - buttons for editing the fragment, deleting it, or moving it to the target location selected in the part layer editor. This can be useful when layer fragments have fallen off the base text because of dramatic changes in it.
 
+## Tiled Text Layer
+
+- ID: `net.fusisoft.tiled-text-layer`
+- role ID: the fragment ID (always starting with `fr.`)
+
+Any tiles-based text layer part uses the same editor to manage fragments and their link to the base text; then, a specialized editor is used when editing or adding fragments.
+
+The editing experience here is similar to that of the token-based text layer, with the difference that the base text is displayed in rows of tiles, rather than in lines of tokens. The coordinates system used is the same, built from a Y and a X value.
+
 ## Layer Fragments
 
 ### Comment
