@@ -188,24 +188,24 @@ As a sample, consider this datation from SEG 46,1531: `367/366 B.C.? - ca. 150 A
 
 ### Historical Date Editor
 
-[[/images/parts/historical-date-tips.png|Historical Date Part Editor]]
+[[/images/parts/historical-date01-tips.png|Historical Date Part Editor]]
 
-The editor allows entering dates either visually through controls, and textually, by just typing the text representing a point.
-
-At the top of the editor you can switch between single-point and two-points (interval) date. According to this selection, you are presented with one or two tabs for points A and B.
-
-To visually edit a point, just fill the controls as required. Whenever you change any of these controls, the textual representation of the point gets automatically updated.
-
-To textually edit a point, type its text in the `text` box, and press Enter or click the *parse text* button; the visual editor controls will be updated accordingly. You can learn about the syntax used for this text by experimenting with the visual controls and seeing the corresponding result. In short:
+The editor allows entering dates either visually through controls, and textually, by just typing the text representing the date. In its initial state, the editor just shows the date in its textual form. This includes one or two points, separated by `--`, each with this syntax:
 
 - the value can be prefixed with `c.` = about.
 - the value uses digits or Roman numerals for centuries. When using digits and you want to represent a 2-years span, add the second year (eventually also abbreviated) after a slash (e.g. `25/4 BC`).
 - the value is followed by `BC` or `AD` for the era, and by `?` for dubious.
 - the optional hint is between braces at the end of the text.
 
-To accept the changes for each point A or B, click the round checkmark button.
+For instance, `c.123 AD -- III AD` is a range composed by two points (A and B).
 
-Finally, you can use the red X button to reset all the point data at once.
+Here you just type a date and press Enter, or click the corresponding button at the edge of the text box.
+
+If you expand the visual editor, you will be able to edit each point visually. At the top of the visual editor you can switch between single-point and two-points (interval) date. According to this selection, you are presented with one or two tabs for points A and B.
+
+[[/images/parts/historical-date02-tips.png|Historical Date Part Editor - Visual]]
+
+To visually edit a point, just fill the controls as required and when done click the round save button (to discard changes, click the red X button). Whenever you save changes here, the textual representation of the point gets automatically updated.
 
 ## Index Keywords
 
